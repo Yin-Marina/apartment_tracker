@@ -11218,5 +11218,45 @@
         "price": "$1550 per month",
         "checkin_date": "Available Now",
         "date_extracted": "2026-12-07"
+    },
+    {
+        "apartment": "430 Daly Ave.",
+        "company": "Fleming",
+        "index": "4",
+        "type": "2 Bedroom",
+        "bathrooms": "1 Bathroom(s)",
+        "price": "$2100 per month",
+        "checkin_date": "Available Now",
+        "date_extracted": "2026-12-10"
+    },
+    {
+        "apartment": "195 Cooper St.",
+        "company": "Fleming",
+        "index": "7",
+        "type": "1 Bedroom",
+        "bathrooms": "1 Bathroom(s)",
+        "price": "$1550 per month",
+        "checkin_date": "Jan 01, 2027",
+        "date_extracted": "2026-12-10"
+    },
+    {
+        "apartment": "195 Cooper St.",
+        "company": "Fleming",
+        "index": "4",
+        "type": "1 Bedroom",
+        "bathrooms": "1 Bathroom(s)",
+        "price": "$1500 per month",
+        "checkin_date": "Available Now",
+        "date_extracted": "2026-12-10"
+    },
+    {
+        "apartment": "195 Cooper St.",
+        "company": "Fleming",
+        "index": "10",
+        "type": "1 Bedroom",
+        "bathrooms": "1 Bathroom(s)",
+        "price": "$1450 per month",
+        "checkin_date": "Available Now",
+        "date_extracted": "2026-12-10"
     }
 ]
